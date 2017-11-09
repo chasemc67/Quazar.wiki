@@ -1,23 +1,17 @@
-[ ] Modify QR code example to work with video, drawing boxes around QR code.    
-[ ] Modify QR code example to fix image rotation like in the Vision apple video.    
-[ ] Integrate QR code detection into ARKit SceneKit. Drop a model on the QR code.   
+Get Basic QR detection working, with an AR Scenekit model rendering on top of the code
 
 
-[ ] Start designing UI buttons.   
-[ ] Integrate with Hue lights. Display on/off buttons.   
-[ ] Display Hue dimming slider.   
+Start Designing UI Buttons.  
+Created On/Off and slider buttons for lights.  
+Integrate with hue lights for a cool demo.  
 
 
-[ ] Buy Echo Show. Disassemble display and figure out a way to stream into app for Alex AR Show Demo.   
+Overlay an Echo Show display over my Echo Dot.   
 
-[ ] Start developing a way models can be delivered over internet (AR-HTML).    
-[ ] Start developing a way functions can be delivered over internet (Swift-Javascript).    
+Create sort of AR-HTML and AR-Javascript-Swift.   
 
-[ ] Display controls based on device location and QR Code.   
-[ ] Develop training pipeline to train model on what real world object looks like (how does google do it with places and stuff?).   
-[ ] Display controls based on location and Real world object. No more QR.    
+Display Controls based on device location and real world object detection.    
 
-[ ] Create online repository of locations and objects that device can "DNS" against to get "AR-webApp".   
-[ ] Change the world.   
+Store locations and real world objects in online DB that you can "DNS" against to download an "AR-ControlApp".  
 
 
